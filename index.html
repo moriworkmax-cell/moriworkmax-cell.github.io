@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moji Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+</head>
+<body>
+  <div id="canvas-container" oncontextmenu="return false;"></div>
+
+  <div id="ui-layer">
+
+    <div id="filter-container">
+      <div id="filter-list">
+        </div>
+    </div>
+
+    <button id="play-btn" title="物理演算の再生/停止" class="active">▶</button>
+    
+    <div id="search-container">
+      <label for="search-input">🔍️:</label>
+      <input type="text" id="search-input" placeholder="search">
+      <span id="search-count"></span>
+      <button id="clear-button">×</button>
+     
+    </div>
+
+    <div id="popup" class="hidden">
+      
+      <div class="popup-header-row">
+        <h2 id="popup-title">文字</h2>
+        <button id="copy-btn" title="copy">📋</button>
+      </div>
+
+      <div id="popup-meta">
+        <span id="popup-type">種別</span>
+        <span id="popup-count">0回</span>
+      </div>
+      <p id="popup-content">ここに駅名リストが入ります...</p>
+    </div>
+
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
